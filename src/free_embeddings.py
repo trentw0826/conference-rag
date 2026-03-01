@@ -42,12 +42,16 @@ def generate_embeddings(csv_file, column_name, output_dir="output_embeddings"):
         print(f"An error occurred: {e}")
 
 if __name__ == "__main__":
-    # Create a timestamped output directory
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    output_dir = "free"
+    # Get the data directory path
+    data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+    output_dir = os.path.join(data_dir, "free")
+    
+    # Input file paths
+    talks_file = os.path.join(data_dir, "SCRAPED_TALKS.csv")
+    paragraphs_file = os.path.join(data_dir, "SCRAPED_PARAGRAPHS.csv")
 
     print("Start talks:", datetime.now().strftime("%H:%M:%S"))
-    generate_embeddings("SCRAPED_TALKS.csv", "talk", output_dir)
+    generate_embeddings(talks_file, "talk", output_dir)
     print("Start paragraphs:", datetime.now().strftime("%H:%M:%S"))
-    generate_embeddings("SCRAPED_PARAGRAPHS.csv", "paragraph", output_dir)
+    generate_embeddings(paragraphs_file, "paragraph", output_dir)
     print("Finish:", datetime.now().strftime("%H:%M:%S"))

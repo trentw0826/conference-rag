@@ -63,10 +63,16 @@ def get_embedding(texts, output_dir, model="text-embedding-3-small", max_tokens=
 
 
 if __name__ == "__main__":
-    output_dir = "openai"
+    # Get the data directory path
+    data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+    output_dir = os.path.join(data_dir, "openai")
+    
+    # Input file paths
+    talks_file = os.path.join(data_dir, "SCRAPED_TALKS.csv")
+    paragraphs_file = os.path.join(data_dir, "SCRAPED_PARAGRAPHS.csv")
 
     # Process talks.csv
-    df = pd.read_csv("SCRAPED_TALKS.csv")
+    df = pd.read_csv(talks_file)
     df["embedding"] = get_embedding(
         df["text"].tolist(), output_dir, model="text-embedding-3-small"
     )
@@ -74,18 +80,18 @@ if __name__ == "__main__":
     df.to_csv(output_talks, index=False)
 
     # Process paragraphs.csv
-    df = pd.read_csv("SCRAPED_PARAGRAPHS.csv")
+    df = pd.read_csv(paragraphs_file)
     df["embedding"] = get_embedding(
         df["text"].tolist(), output_dir, model="text-embedding-3-small"
     )
     output_paragraphs = os.path.join(output_dir, "openai_paragraphs.csv")
     df.to_csv(output_paragraphs, index=False)
 
-    file_to_delete = "SCRAPED_TALKS.csv"
-    if os.path.exists(file_to_delete):
-        os.remove(file_to_delete)
-        print(f"Deleted file: {file_to_delete}")
-    file_to_delete = "SCRAPED_PARAGRAPHS.csv"
-    if os.path.exists(file_to_delete):
-        os.remove(file_to_delete)
+    # Optionally delete the original scraped files
+    if os.path.exists(talks_file):
+        os.remove(talks_file)
+        print(f"Deleted file: {talks_file}")
+    if os.path.exists(paragraphs_file):
+        os.remove(paragraphs_file)
+        print(f"Deleted file: {paragraphs_file}")
         print(f"Deleted file: {file_to_delete}")

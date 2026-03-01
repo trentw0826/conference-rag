@@ -103,7 +103,12 @@ def cluster_paragraph_embeddings(csv_file, k, prefix):
 
 # Execute the clustering
 if __name__ == "__main__":
+    # Get the data directory path
+    data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+    free_dir = os.path.join(data_dir, "free")
+    openai_dir = os.path.join(data_dir, "openai")
+    
     print("Start paragraphs:", datetime.now().strftime("%H:%M:%S"))
-    cluster_paragraph_embeddings("free_paragraphs.csv", 3, "free")
-    cluster_paragraph_embeddings("openai_paragraphs.csv", 3, "openai")
+    cluster_paragraph_embeddings("free_paragraphs.csv", 3, free_dir)
+    cluster_paragraph_embeddings("openai_paragraphs.csv", 3, openai_dir)
     print("Finish:", datetime.now().strftime("%H:%M:%S"))
