@@ -66,7 +66,7 @@ if __name__ == "__main__":
     # Get the data directory path
     data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
     output_dir = os.path.join(data_dir, "openai")
-    
+
     # Input file paths
     talks_file = os.path.join(data_dir, "SCRAPED_TALKS.csv")
     paragraphs_file = os.path.join(data_dir, "SCRAPED_PARAGRAPHS.csv")
