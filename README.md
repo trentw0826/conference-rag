@@ -29,7 +29,8 @@ conference-rag/
 │   ├── free_embeddings.py # Generates embeddings using SentenceTransformer
 │   ├── openai_embeddings.py # Generates embeddings using OpenAI API
 │   ├── clusters.py        # K-means clustering on embeddings
-│   └── similarity_search.py # Semantic search for relevant talks
+│   ├── similarity_search.py # Semantic search for relevant talks
+│   └── rag_chatbot.py     # Interactive RAG chatbot with ChatGPT
 ├── data/                   # Output directory (generated)
 ├── config.json            # Configuration file (not in git)
 ├── config.example.json    # Configuration template
@@ -37,7 +38,8 @@ conference-rag/
 ├── setup.py              # Package setup file
 ├── .gitignore            # Git ignore patterns
 ├── README.md             # This file
-└── SIMILARITY_ANALYSIS.md # Analysis of similarity search results
+├── SIMILARITY_ANALYSIS.md # Analysis of similarity search results
+└── IMPLEMENTATION_NOTES.md # RAG implementation notes
 ```
 
 ### Key Files
@@ -47,6 +49,7 @@ conference-rag/
 - **`src/openai_embeddings.py`** - Generates embeddings using OpenAI's embedding API
 - **`src/clusters.py`** - Performs k-means clustering on embeddings to identify similar content
 - **`src/similarity_search.py`** - Performs semantic similarity search to find relevant talks for questions
+- **`src/rag_chatbot.py`** - Interactive RAG chatbot that augments prompts with retrieved context and queries ChatGPT
 - **`config.json`** - Configuration file for API keys and scraping parameters (excluded from git)
 
 ## Getting Started
@@ -55,6 +58,7 @@ conference-rag/
 
 - Python 3.8 or higher
 - pip (Python package manager)
+- OpenAI API key for ChatGPT features
 - (Optional) CUDA-capable GPU for faster embedding generation
 
 ### Installation
@@ -168,6 +172,30 @@ conference-rag/
    ```
 
    This script will search for the most relevant talks, paragraphs, and clusters for predefined questions using both embedding methods. Results are saved to `data/similarity_search_results.txt`. See [SIMILARITY_ANALYSIS.md](SIMILARITY_ANALYSIS.md) for a detailed analysis of the results.
+
+6. **Interactive RAG Chatbot:**
+
+   ```bash
+   python -m src.rag_chatbot
+   ```
+
+   or
+
+   ```bash
+   python src/rag_chatbot.py
+   ```
+
+   Launch an interactive chatbot that uses retrieval-augmented generation. Ask questions and the system will:
+   - Retrieve relevant conference talk content using embeddings
+   - Augment your question with the retrieved context
+   - Send the augmented prompt to ChatGPT
+   - Display an informed response with source citations
+
+   **Command-line mode** (answer a single question without interaction):
+
+   ```bash
+   python src/rag_chatbot.py "How can I strengthen my faith?"
+   ```
 
 ## Embedding Comparison
 
