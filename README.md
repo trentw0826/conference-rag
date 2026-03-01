@@ -28,14 +28,16 @@ conference-rag/
 │   ├── scraper.py         # Scrapes LDS General Conference talks
 │   ├── free_embeddings.py # Generates embeddings using SentenceTransformer
 │   ├── openai_embeddings.py # Generates embeddings using OpenAI API
-│   └── clusters.py        # K-means clustering on embeddings
+│   ├── clusters.py        # K-means clustering on embeddings
+│   └── similarity_search.py # Semantic search for relevant talks
 ├── data/                   # Output directory (generated)
 ├── config.json            # Configuration file (not in git)
 ├── config.example.json    # Configuration template
 ├── requirements.txt       # Python dependencies
 ├── setup.py              # Package setup file
 ├── .gitignore            # Git ignore patterns
-└── README.md             # This file
+├── README.md             # This file
+└── SIMILARITY_ANALYSIS.md # Analysis of similarity search results
 ```
 
 ### Key Files
@@ -44,6 +46,7 @@ conference-rag/
 - **`src/free_embeddings.py`** - Generates embeddings using the free SentenceTransformer model
 - **`src/openai_embeddings.py`** - Generates embeddings using OpenAI's embedding API
 - **`src/clusters.py`** - Performs k-means clustering on embeddings to identify similar content
+- **`src/similarity_search.py`** - Performs semantic similarity search to find relevant talks for questions
 - **`config.json`** - Configuration file for API keys and scraping parameters (excluded from git)
 
 ## Getting Started
@@ -151,6 +154,20 @@ conference-rag/
    ```bash
    python src/clusters.py
    ```
+
+5. **Search for Similar Content:**
+
+   ```bash
+   python -m src.similarity_search
+   ```
+
+   or
+
+   ```bash
+   python src/similarity_search.py
+   ```
+
+   This script will search for the most relevant talks, paragraphs, and clusters for predefined questions using both embedding methods. Results are saved to `data/similarity_search_results.txt`. See [SIMILARITY_ANALYSIS.md](SIMILARITY_ANALYSIS.md) for a detailed analysis of the results.
 
 ## Embedding Comparison
 

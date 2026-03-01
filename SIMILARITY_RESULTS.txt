@@ -1,0 +1,629 @@
+================================================================================
+QUESTION: How can I gain a testimony of Jesus Christ?
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FREE EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] After the Trial of Our Faith
+Speaker: By Elder Jorge M. Alvarado
+Conference: October 2019
+Similarity Score: 0.5759
+URL: https://www.churchofjesuschrist.org/study/general-conference/2019/10/28alvarado?lang=eng
+
+    [2] The Power of Ministering to the One
+        Speaker: By Elder Peter M. Johnson
+        Conference: October 2025
+        Similarity Score: 0.5678
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2025/10/44johnson?lang=eng
+
+    [3] We Talk of Christ
+        Speaker: By Elder Neil L. Andersen
+        Conference: October 2020
+        Similarity Score: 0.5621
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/45andersen?lang=eng
+
+PARAGRAPHS:
+[1] The Testimony of Jesus
+Speaker: By Elder D. Todd Christofferson
+Conference: April 2024
+Similarity Score: 0.7394
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/51christofferson?lang=eng
+
+    [2] Nourishing and Bearing Your Testimony
+        Speaker: By Elder Gary E. Stevenson
+        Conference: October 2022
+        Similarity Score: 0.7279
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/55stevenson?lang=eng
+
+    [3] Remember What Matters Most
+        Speaker: By President M. Russell Ballard
+        Conference: April 2023
+        Similarity Score: 0.7227
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/52ballard?lang=eng
+
+CLUSTERS:
+[1] Nourishing and Bearing Your Testimony
+Speaker: By Elder Gary E. Stevenson
+Conference: October 2022
+Similarity Score: 0.7473
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/55stevenson?lang=eng
+
+    [2] Remember What Matters Most
+        Speaker: By President M. Russell Ballard
+        Conference: April 2023
+        Similarity Score: 0.7334
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/52ballard?lang=eng
+
+    [3] Never Give Up an Opportunity to Testify of Christ
+        Speaker: By President Bonnie H. Cordon
+        Conference: April 2023
+        Similarity Score: 0.7065
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/12cordon?lang=eng
+
+────────────────────────────────────────────────────────────────────────────────
+OPENAI EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Nourishing and Bearing Your Testimony
+Speaker: By Elder Gary E. Stevenson
+Conference: October 2022
+Similarity Score: 0.6501
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/55stevenson?lang=eng
+
+    [2] Never Give Up an Opportunity to Testify of Christ
+        Speaker: By President Bonnie H. Cordon
+        Conference: April 2023
+        Similarity Score: 0.6354
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/12cordon?lang=eng
+
+    [3] The Eternal Gift of Testimony
+        Speaker: By Elder Kevin G. Brown
+        Conference: October 2025
+        Similarity Score: 0.6154
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2025/10/24brown?lang=eng
+
+PARAGRAPHS:
+[1] Nourishing and Bearing Your Testimony
+Speaker: By Elder Gary E. Stevenson
+Conference: October 2022
+Similarity Score: 0.7203
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/55stevenson?lang=eng
+
+    [2] The Testimony of Jesus
+        Speaker: By Elder D. Todd Christofferson
+        Conference: April 2024
+        Similarity Score: 0.7074
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/51christofferson?lang=eng
+
+    [3] Remember What Matters Most
+        Speaker: By President M. Russell Ballard
+        Conference: April 2023
+        Similarity Score: 0.7036
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/52ballard?lang=eng
+
+CLUSTERS:
+[1] Nourishing and Bearing Your Testimony
+Speaker: By Elder Gary E. Stevenson
+Conference: October 2022
+Similarity Score: 0.7309
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/55stevenson?lang=eng
+
+    [2] Remember What Matters Most
+        Speaker: By President M. Russell Ballard
+        Conference: April 2023
+        Similarity Score: 0.7297
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/52ballard?lang=eng
+
+    [3] Never Give Up an Opportunity to Testify of Christ
+        Speaker: By President Bonnie H. Cordon
+        Conference: April 2023
+        Similarity Score: 0.7050
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/12cordon?lang=eng
+
+================================================================================
+QUESTION: What are some ways to deal with challenges in life and find a purpose?
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FREE EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Focus on Jesus Christ
+Speaker: By Brother Milton Camargo
+Conference: April 2023
+Similarity Score: 0.5324
+URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/32camargo?lang=eng
+
+    [2] Hallmarks of Happiness
+        Speaker: By Elder Gary B. Sabin
+        Conference: October 2023
+        Similarity Score: 0.4448
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/10/31sabin?lang=eng
+
+    [3] Remember Thy Suffering Saints, O Our God
+        Speaker: By Elder Anthony D. Perkins
+        Conference: October 2021
+        Similarity Score: 0.4370
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/53perkins?lang=eng
+
+PARAGRAPHS:
+[1] Be of Good Cheer
+Speaker: By President Dallin H. Oaks
+Conference: October 2020
+Similarity Score: 0.5962
+URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/36oaks?lang=eng
+
+    [2] A Higher Joy
+        Speaker: By Elder Dieter F. Uchtdorf
+        Conference: April 2024
+        Similarity Score: 0.5939
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/35uchtdorf?lang=eng
+
+    [3] God Knows and Loves You
+        Speaker: By Elder Alan T. Phillips
+        Conference: October 2023
+        Similarity Score: 0.5914
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/10/27phillips?lang=eng
+
+CLUSTERS:
+[1] Opposition in All Things
+Speaker: By Elder Mathias Held
+Conference: April 2024
+Similarity Score: 0.5607
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/54held?lang=eng
+
+    [2] Focus on Jesus Christ
+        Speaker: By Brother Milton Camargo
+        Conference: April 2023
+        Similarity Score: 0.5402
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/32camargo?lang=eng
+
+    [3] Remember Thy Suffering Saints, O Our God
+        Speaker: By Elder Anthony D. Perkins
+        Conference: October 2021
+        Similarity Score: 0.5311
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/53perkins?lang=eng
+
+────────────────────────────────────────────────────────────────────────────────
+OPENAI EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Opposition in All Things
+Speaker: By Elder Mathias Held
+Conference: April 2024
+Similarity Score: 0.4628
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/54held?lang=eng
+
+    [2] Be of Good Cheer
+        Speaker: By President Dallin H. Oaks
+        Conference: October 2020
+        Similarity Score: 0.4483
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/36oaks?lang=eng
+
+    [3] Remember Thy Suffering Saints, O Our God
+        Speaker: By Elder Anthony D. Perkins
+        Conference: October 2021
+        Similarity Score: 0.4301
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/53perkins?lang=eng
+
+PARAGRAPHS:
+[1] God Knows and Loves You
+Speaker: By Elder Alan T. Phillips
+Conference: October 2023
+Similarity Score: 0.5521
+URL: https://www.churchofjesuschrist.org/study/general-conference/2023/10/27phillips?lang=eng
+
+    [2] We Can Do Hard Things through Him
+        Speaker: By Elder Isaac K. Morrison
+        Conference: October 2022
+        Similarity Score: 0.5484
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/56morrison?lang=eng
+
+    [3] Am I a Child of God?
+        Speaker: By Elder Brian K. Taylor
+        Conference: April 2018
+        Similarity Score: 0.5167
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/04/am-i-a-child-of-god?lang=eng
+
+CLUSTERS:
+[1] Opposition in All Things
+Speaker: By Elder Mathias Held
+Conference: April 2024
+Similarity Score: 0.5070
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/54held?lang=eng
+
+    [2] Remember Thy Suffering Saints, O Our God
+        Speaker: By Elder Anthony D. Perkins
+        Conference: October 2021
+        Similarity Score: 0.4842
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/53perkins?lang=eng
+
+    [3] Your Priesthood Playbook
+        Speaker: By Elder Gary E. Stevenson
+        Conference: April 2019
+        Similarity Score: 0.4771
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2019/04/31stevenson?lang=eng
+
+================================================================================
+QUESTION: How can I fix my car if it won't start?
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FREE EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Look to God and Live
+Speaker: By Elder D. Todd Christofferson
+Conference: October 2025
+Similarity Score: 0.2181
+URL: https://www.churchofjesuschrist.org/study/general-conference/2025/10/45christofferson?lang=eng
+
+    [2] Focus on Jesus Christ
+        Speaker: By Brother Milton Camargo
+        Conference: April 2023
+        Similarity Score: 0.1584
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/32camargo?lang=eng
+
+    [3] Until Seventy Times Seven
+        Speaker: By Elder Lynn G. Robbins
+        Conference: April 2018
+        Similarity Score: 0.1538
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/04/until-seventy-times-seven?lang=eng
+
+PARAGRAPHS:
+[1] Your Great Adventure
+Speaker: By Elder Dieter F. Uchtdorf
+Conference: October 2019
+Similarity Score: 0.3547
+URL: https://www.churchofjesuschrist.org/study/general-conference/2019/10/43uchtdorf?lang=eng
+
+    [2] Sisters Participation in the Gathering of Israel
+        Speaker: By President Russell M. Nelson
+        Conference: October 2018
+        Similarity Score: 0.3520
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/sisters-participation-in-the-gathering-of-israel?lang=eng
+
+    [3] He Is Risen with Healing in His Wings:
+        Speaker: By Elder Patrick Kearon
+        Conference: April 2022
+        Similarity Score: 0.3414
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/24kearon?lang=eng
+
+CLUSTERS:
+[1] The Covenant Path: The Way to Eternal Life
+Speaker: By Elder Adeyinka A. Ojediran
+Conference: April 2022
+Similarity Score: 0.2488
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/52ojediran?lang=eng
+
+    [2] He Could Heal Me!
+        Speaker: By Elder Peter F. Meurs
+        Conference: April 2023
+        Similarity Score: 0.2109
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/04/24meurs?lang=eng
+
+    [3] Your Great Adventure
+        Speaker: By Elder Dieter F. Uchtdorf
+        Conference: October 2019
+        Similarity Score: 0.2103
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2019/10/43uchtdorf?lang=eng
+
+────────────────────────────────────────────────────────────────────────────────
+OPENAI EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Christ Heals That Which Is Broken
+Speaker: By Amy A. Wright
+Conference: April 2022
+Similarity Score: 0.1806
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/42wright?lang=eng
+
+    [2] Wilt Thou Be Made Whole?
+        Speaker: By Elder Matthew L. Carpenter
+        Conference: October 2018
+        Similarity Score: 0.1638
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/wilt-thou-be-made-whole?lang=eng
+
+    [3] The Healing Power of Jesus Christ
+        Speaker: By Cristina B. Franco
+        Conference: October 2020
+        Similarity Score: 0.1600
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/34franco?lang=eng
+
+PARAGRAPHS:
+[1] The Covenant Path: The Way to Eternal Life
+Speaker: By Elder Adeyinka A. Ojediran
+Conference: April 2022
+Similarity Score: 0.3929
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/52ojediran?lang=eng
+
+    [2] The Covenant Path: The Way to Eternal Life
+        Speaker: By Elder Adeyinka A. Ojediran
+        Conference: April 2022
+        Similarity Score: 0.3665
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/52ojediran?lang=eng
+
+    [3] Sisters Participation in the Gathering of Israel
+        Speaker: By President Russell M. Nelson
+        Conference: October 2018
+        Similarity Score: 0.3190
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/sisters-participation-in-the-gathering-of-israel?lang=eng
+
+CLUSTERS:
+[1] The Covenant Path: The Way to Eternal Life
+Speaker: By Elder Adeyinka A. Ojediran
+Conference: April 2022
+Similarity Score: 0.4201
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/52ojediran?lang=eng
+
+    [2] Sisters Participation in the Gathering of Israel
+        Speaker: By President Russell M. Nelson
+        Conference: October 2018
+        Similarity Score: 0.2487
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/sisters-participation-in-the-gathering-of-israel?lang=eng
+
+    [3] Opposition in All Things
+        Speaker: By Elder Mathias Held
+        Conference: April 2024
+        Similarity Score: 0.2228
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/54held?lang=eng
+
+================================================================================
+QUESTION: This text is completely irrelevant, and isn't even a question.
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FREE EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Following Jesus: Being a Peacemaker
+Speaker: By Elder Neil L. Andersen
+Conference: April 2022
+Similarity Score: 0.2517
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/15andersen?lang=eng
+
+    [2] Words Matter
+        Speaker: By Elder Ronald A. Rasband
+        Conference: April 2024
+        Similarity Score: 0.2448
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/41rasband?lang=eng
+
+    [3] Pure Love: The True Sign of Every True Disciple of Jesus Christ
+        Speaker: By Elder Massimo De Feo
+        Conference: April 2018
+        Similarity Score: 0.2439
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/04/pure-love-the-true-sign-of-every-true-disciple-of-jesus-christ?lang=eng
+
+PARAGRAPHS:
+[1] Words Matter
+Speaker: By Elder Ronald A. Rasband
+Conference: April 2024
+Similarity Score: 0.3796
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/41rasband?lang=eng
+
+    [2] The Family ProclamationWords from God
+        Speaker: By Elder Ronald A. Rasband
+        Conference: October 2025
+        Similarity Score: 0.3352
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2025/10/21rasband?lang=eng
+
+    [3] Our Personal Savior
+        Speaker: By Elder Michael John U. Teh
+        Conference: April 2021
+        Similarity Score: 0.3253
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/04/48teh?lang=eng
+
+CLUSTERS:
+[1] The Correct Name of the Church
+Speaker: By President Russell M. Nelson
+Conference: October 2018
+Similarity Score: 0.3707
+URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/the-correct-name-of-the-church?lang=eng
+
+    [2] Words Matter
+        Speaker: By Elder Ronald A. Rasband
+        Conference: April 2024
+        Similarity Score: 0.3201
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/41rasband?lang=eng
+
+    [3] The Eye of Faith
+        Speaker: By Elder Neil L. Andersen
+        Conference: April 2019
+        Similarity Score: 0.3197
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2019/04/25andersen?lang=eng
+
+────────────────────────────────────────────────────────────────────────────────
+OPENAI EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Sustainable Societies
+Speaker: By Elder D. Todd Christofferson
+Conference: October 2020
+Similarity Score: 0.2079
+URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/22christofferson?lang=eng
+
+    [2] The Greatest Possession
+        Speaker: By Elder Jeffrey R. Holland
+        Conference: October 2021
+        Similarity Score: 0.2075
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/12holland?lang=eng
+
+    [3] Gods Intent Is to Bring You Home
+        Speaker: By Elder Patrick Kearon
+        Conference: April 2024
+        Similarity Score: 0.2065
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/04/45kearon?lang=eng
+
+PARAGRAPHS:
+[1] Lift Up Your Heart and Rejoice
+Speaker: By Elder Marcos A. Aidukaitis
+Conference: April 2022
+Similarity Score: 0.3772
+URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/25aidukaitis?lang=eng
+
+    [2] The Correct Name of the Church
+        Speaker: By President Russell M. Nelson
+        Conference: October 2018
+        Similarity Score: 0.3545
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/the-correct-name-of-the-church?lang=eng
+
+    [3] Overcome the World and Find Rest
+        Speaker: By President Russell M. Nelson
+        Conference: October 2022
+        Similarity Score: 0.3128
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/47nelson?lang=eng
+
+CLUSTERS:
+[1] The Correct Name of the Church
+Speaker: By President Russell M. Nelson
+Conference: October 2018
+Similarity Score: 0.3261
+URL: https://www.churchofjesuschrist.org/study/general-conference/2018/10/the-correct-name-of-the-church?lang=eng
+
+    [2] Behold the Man!
+        Speaker: By Elder Dieter F. Uchtdorf
+        Conference: April 2018
+        Similarity Score: 0.3250
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2018/04/behold-the-man?lang=eng
+
+    [3] The Prodigal and the Road That Leads Home
+        Speaker: By Elder Dieter F. Uchtdorf
+        Conference: October 2023
+        Similarity Score: 0.3241
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2023/10/45uchtdorf?lang=eng
+
+================================================================================
+QUESTION: What are the key insights from the most recent conference talks?
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+FREE EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Blessed Are the Peacemakers
+Speaker: By Elder Gary E. Stevenson
+Conference: October 2025
+Similarity Score: 0.4511
+URL: https://www.churchofjesuschrist.org/study/general-conference/2025/10/12stevenson?lang=eng
+
+    [2] Preaching the Gospel of Peace
+        Speaker: By President Russell M. Nelson
+        Conference: April 2022
+        Similarity Score: 0.4434
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/11nelson?lang=eng
+
+    [3] A New Normal
+        Speaker: By President Russell M. Nelson
+        Conference: October 2020
+        Similarity Score: 0.4422
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/10/58nelson?lang=eng
+
+PARAGRAPHS:
+[1] Sons and Daughters of God
+Speaker: By Elder Rubn V. Alliaud
+Conference: October 2024
+Similarity Score: 0.6021
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/10/55alliaud?lang=eng
+
+    [2] My Love for the Savior Is My Why
+        Speaker: By Elder Ricardo P. Gimnez
+        Conference: April 2025
+        Similarity Score: 0.5751
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2025/04/17gimenez?lang=eng
+
+    [3] Opening Message
+        Speaker: By President Russell M. Nelson
+        Conference: April 2020
+        Similarity Score: 0.5492
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/04/11nelson?lang=eng
+
+CLUSTERS:
+[1] Following Christ
+Speaker: By President Dallin H. Oaks
+Conference: October 2024
+Similarity Score: 0.5525
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/10/18oaks?lang=eng
+
+    [2] Opening Message
+        Speaker: By President Russell M. Nelson
+        Conference: April 2020
+        Similarity Score: 0.5447
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/04/11nelson?lang=eng
+
+    [3] Preaching the Gospel of Peace
+        Speaker: By President Russell M. Nelson
+        Conference: April 2022
+        Similarity Score: 0.5332
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/11nelson?lang=eng
+
+────────────────────────────────────────────────────────────────────────────────
+OPENAI EMBEDDINGS
+────────────────────────────────────────────────────────────────────────────────
+
+TALKS:
+[1] Pure Truth, Pure Doctrine, and Pure Revelation
+Speaker: By President Russell M. Nelson
+Conference: October 2021
+Similarity Score: 0.3799
+URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/11nelson?lang=eng
+
+    [2] Opening Message
+        Speaker: By President Russell M. Nelson
+        Conference: April 2020
+        Similarity Score: 0.3411
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/04/11nelson?lang=eng
+
+    [3] What Is True?
+        Speaker: By President Russell M. Nelson
+        Conference: October 2022
+        Similarity Score: 0.3401
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/19nelson?lang=eng
+
+PARAGRAPHS:
+[1] Sons and Daughters of God
+Speaker: By Elder Rubn V. Alliaud
+Conference: October 2024
+Similarity Score: 0.4487
+URL: https://www.churchofjesuschrist.org/study/general-conference/2024/10/55alliaud?lang=eng
+
+    [2] An Especially Noble Calling
+        Speaker: By Joy D. Jones
+        Conference: April 2020
+        Similarity Score: 0.4445
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2020/04/14jones?lang=eng
+
+    [3] What Is True?
+        Speaker: By President Russell M. Nelson
+        Conference: October 2022
+        Similarity Score: 0.4343
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/10/19nelson?lang=eng
+
+CLUSTERS:
+[1] Pure Truth, Pure Doctrine, and Pure Revelation
+Speaker: By President Russell M. Nelson
+Conference: October 2021
+Similarity Score: 0.4373
+URL: https://www.churchofjesuschrist.org/study/general-conference/2021/10/11nelson?lang=eng
+
+    [2] Sons and Daughters of God
+        Speaker: By Elder Rubn V. Alliaud
+        Conference: October 2024
+        Similarity Score: 0.4297
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2024/10/55alliaud?lang=eng
+
+    [3] Preaching the Gospel of Peace
+        Speaker: By President Russell M. Nelson
+        Conference: April 2022
+        Similarity Score: 0.4102
+        URL: https://www.churchofjesuschrist.org/study/general-conference/2022/04/11nelson?lang=eng
