@@ -240,9 +240,13 @@ if __name__ == "__main__":
 
     logging.info(f"Scraped {len(talks_data)} talks")
 
-    # Save to CSV
+    # Create data directory if it doesn't exist
+    data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+    os.makedirs(data_dir, exist_ok=True)
+
+    # Save to CSV in data directory
     talks_df = pd.DataFrame(talks_data)
     paragraphs_df = pd.DataFrame(paragraphs_data)
-    talks_df.to_csv("SCRAPED_TALKS.csv", index=False)
-    paragraphs_df.to_csv("SCRAPED_PARAGRAPHS.csv", index=False)
+    talks_df.to_csv(os.path.join(data_dir, "SCRAPED_TALKS.csv"), index=False)
+    paragraphs_df.to_csv(os.path.join(data_dir, "SCRAPED_PARAGRAPHS.csv"), index=False)
     print("End Time:", datetime.now().strftime("%H:%M:%S"))
