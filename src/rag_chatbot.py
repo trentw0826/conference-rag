@@ -28,6 +28,9 @@ with open(config_path) as config:
 # Initialize OpenAI client
 client = OpenAI(api_key=openaiKey)
 
+# Minimum similarity threshold below which we consider results not relevant
+MIN_SIMILARITY = 0.6
+
 # Global models and data cache
 free_model = None
 loaded_data = {}
@@ -69,6 +72,43 @@ def generate_openai_embedding(text):
     text = text.replace("\n", " ")
     response = client.embeddings.create(input=[text], model="text-embedding-3-small")
     return np.array(response.data[0].embedding)
+
+
+def clarify_question(question, model="gpt-3.5-turbo"):
+    """
+    Ask OpenAI to rephrase/clarify the user's question for the purpose of embedding/search.
+
+    Returns a short, focused rewrite suitable for semantic search. If clarification
+    fails, returns the original question.
+    """
+    try:
+        system_msg = (
+            "You are an assistant that rewrites user questions to be concise, explicit, "
+            "and optimized for semantic search over LDS General Conference talk content. "
+            "Keep the meaning and intent exactly the same, expand short phrases into "
+            "clear search-friendly queries, and return ONLY the clarified query on a "
+            "single line with no commentary."
+        )
+
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": system_msg},
+                {"role": "user", "content": f"Original question: {question}"},
+            ],
+            temperature=0.0,
+            max_tokens=128,
+        )
+
+        clarified = response.choices[0].message.content.strip()
+        # Keep only the first line in case model returns extra lines
+        clarified_line = clarified.splitlines()[0].strip()
+        if clarified_line:
+            return clarified_line
+        return question
+    except Exception:
+        # On any failure, fall back to original question
+        return question
 
 
 def find_top_similar(query_embedding, df, top_k=3):
@@ -124,12 +164,18 @@ def retrieve_context(question, embedding_type="free", dataset="paragraphs", top_
     # Load embeddings
     df = load_embeddings_file(file_path)
 
-    # Generate embedding for question
+    # Clarify the question for embedding/search
+    print("Clarifying question for better search embeddings...")
+    clarified_question = clarify_question(question)
+    if clarified_question != question:
+        print(f"Clarified question: {clarified_question}")
+
+    # Generate embedding for (clarified) question
     print(f"Generating {embedding_type} embedding for question...")
     if embedding_type == "free":
-        query_embedding = generate_free_embedding(question)
+        query_embedding = generate_free_embedding(clarified_question)
     else:
-        query_embedding = generate_openai_embedding(question)
+        query_embedding = generate_openai_embedding(clarified_question)
 
     # Find similar content
     print(f"Searching {dataset} for relevant content...")
@@ -295,6 +341,25 @@ def chat_loop():
             if show_sources:
                 display_sources(context_items)
 
+            # If top similarity is below threshold, give a custom response
+            try:
+                top_score = (
+                    max([it["similarity"] for it in context_items])
+                    if context_items
+                    else 0.0
+                )
+            except Exception:
+                top_score = 0.0
+
+            if top_score < MIN_SIMILARITY:
+                print("\n" + "-" * 80)
+                print(
+                    "Assistant: I couldn't find conference talks that are relevant enough to your question. "
+                    "Please try rephrasing, or ask a question specifically about General Conference talks."
+                )
+                print("-" * 80 + "\n")
+                continue
+
             # Build augmented prompt
             print("\nBuilding augmented prompt...")
             augmented_prompt = build_augmented_prompt(question, context_items, dataset)
@@ -331,15 +396,32 @@ if __name__ == "__main__":
             )
             display_sources(context_items)
 
-            augmented_prompt = build_augmented_prompt(question, context_items)
-            print("\nGenerating response...")
-            response = query_chatgpt(augmented_prompt)
+            # If top similarity is below threshold, give a custom response
+            try:
+                top_score = (
+                    max([it["similarity"] for it in context_items])
+                    if context_items
+                    else 0.0
+                )
+            except Exception:
+                top_score = 0.0
 
-            print("\n" + "=" * 80)
-            print("RESPONSE")
-            print("=" * 80)
-            print(response)
-            print("=" * 80 + "\n")
+            if top_score < MIN_SIMILARITY:
+                print("\n" + "-" * 80)
+                print(
+                    "Assistant: I couldn't find conference talks that are relevant enough to your question."
+                )
+                print("-" * 80 + "\n")
+            else:
+                augmented_prompt = build_augmented_prompt(question, context_items)
+                print("\nGenerating response...")
+                response = query_chatgpt(augmented_prompt)
+
+                print("\n" + "=" * 80)
+                print("RESPONSE")
+                print("=" * 80)
+                print(response)
+                print("=" * 80 + "\n")
 
         except Exception as e:
             print(f"Error: {e}")
